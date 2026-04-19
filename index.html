@@ -1,0 +1,29 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AEADE Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>🧠 AEADE Dashboard</h1>
+
+    <div class="card">
+        <input id="income" placeholder="Enter Income"/>
+        <select id="region">
+            <option value="urban">Urban</option>
+            <option value="rural">Rural</option>
+        </select>
+        <button onclick="makeDecision()">Analyze</button>
+    </div>
+
+    <div class="card">
+        <h2 id="decision"></h2>
+        <h3 id="score"></h3>
+        <h3 id="fairness"></h3>
+        <p id="explanation"></p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
